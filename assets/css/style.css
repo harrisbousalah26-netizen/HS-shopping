@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../images/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 1.2rem;
+}
+
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+    background: #111 !important;
+}
+
+.navbar a {
+    color: white !important;
+    font-weight: 500;
+}
+
+
+/* ================= PRODUCT CARD ================= */
+
+.card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card-title {
+    font-weight: bold;
+}
+
+
+/* ================= BUTTONS ================= */
+
+.btn-dark {
+    background: #111;
+    border: none;
+}
+
+.btn-dark:hover {
+    background: gold;
+    color: black;
+}
+
+.btn-warning {
+    background: gold;
+    border: none;
+    color: black;
+}
+
+.btn-warning:hover {
+    background: #d4af37;
+}
+
+
+/* ================= SECTION TITLES ================= */
+
+h2 {
+    font-weight: bold;
+    letter-spacing: 1px;
+}
